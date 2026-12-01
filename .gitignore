@@ -13,3 +13,11 @@ build/
 captures/
 .externalNativeBuild/
 .cxx/
+
+# 판단 채점기: 시세 캐시는 매 실행마다 갱신되는 작업 파일이라 저장소에 남기지 않는다.
+# 어떤 값으로 채점했는지는 scoreboard.json의 price.source·price.fetched_at과 outcomes.jsonl에 남는다.
+market-briefs/morning-0600/scoreboard/prices/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc

@@ -1,0 +1,109 @@
+{
+ "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-11-25-0530.html",
+ "status": "FAIL",
+ "content_status": "PASS",
+ "checks": [
+  {
+   "rule": "F03",
+   "status": "PASS",
+   "message": "파일명 규칙 일치: 2026-11-25-0530",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F01",
+   "status": "PASS",
+   "message": "HTML 25,280B",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F02",
+   "status": "PASS",
+   "message": "TXT 742자",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S01",
+   "status": "PASS",
+   "message": "필수 섹션 9개 순서 일치",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S02",
+   "status": "PASS",
+   "message": "금지 문자열 없음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "C01",
+   "status": "PASS",
+   "message": "수익 보장 표현 없음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S03",
+   "status": "PASS",
+   "message": "DATA CUT 2026-11-25 05:30 (발행 대비 0분)",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S04",
+   "status": "PASS",
+   "message": "결론 블록 있음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "L01",
+   "status": "PASS",
+   "message": "외부 링크 15개 모두 https",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "L02",
+   "status": "UNKNOWN",
+   "message": "링크 생존 검사 미실행(--check-links)",
+   "evidence": [],
+   "optional": true
+  },
+  {
+   "rule": "T01",
+   "status": "PASS",
+   "message": "TXT 날짜 '11월 25일' 일치",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "T02",
+   "status": "PASS",
+   "message": "TXT 시각 오전 5시 30분 (차이 0분)",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "N01",
+   "status": "PASS",
+   "message": "빈 값 0개·미확정 표기 규칙 확인",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F04",
+   "status": "FAIL",
+   "message": "status.json이 최신 브리핑이 아님: date_kst=2026-09-04 vs 2026-11-25",
+   "evidence": [
+    "archive: market-briefs/morning-0600/2026-09-04-0530.html"
+   ],
+   "optional": false
+  }
+ ],
+ "date": "2026-11-25",
+ "file": "2026-11-25-0530.html"
+}

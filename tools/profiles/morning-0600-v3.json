@@ -1,0 +1,81 @@
+{
+  "name": "morning-0600",
+  "description": "오전 6시(KST) 음성 브리핑 채널의 2026-12-02 시점 실제 양식. V6 마스터에서 섹션명이 진화해 있어 별도 프로필로 고정한다(설계 §3.4 드리프트 처리). 2026-12-02부터 맨 끝에 '10 판단 채점표'(자동 채점 블록)가 붙으므로 허용 섹션에 넣었다.",
+  "filename_pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{4}$",
+  "min_html_bytes": 15000,
+  "min_txt_chars": 400,
+  "status_file": "status.json",
+  "required_sections": [
+    {
+      "name": "상승 요인",
+      "pattern": "^상승 요인$"
+    },
+    {
+      "name": "위험 요인",
+      "pattern": "^위험 요인$"
+    },
+    {
+      "name": "01",
+      "pattern": "^01\\b"
+    },
+    {
+      "name": "02",
+      "pattern": "^02\\b"
+    },
+    {
+      "name": "03",
+      "pattern": "^03\\b"
+    },
+    {
+      "name": "04",
+      "pattern": "^04\\b"
+    },
+    {
+      "name": "05",
+      "pattern": "^05\\b"
+    },
+    {
+      "name": "06 Scenario & Action",
+      "pattern": "^06\\b"
+    },
+    {
+      "name": "07 Watch",
+      "pattern": "^07\\b"
+    },
+    {
+      "name": "핵심 결론",
+      "pattern": "^핵심 결론"
+    },
+    {
+      "name": "08 Today Checklist",
+      "pattern": "^08\\b"
+    },
+    {
+      "name": "Sources",
+      "pattern": "^Sources"
+    }
+  ],
+  "allowed_extra_sections": [
+    "^09\\b",
+    "^Appendix",
+    "^참고",
+    "^10\\b"
+  ],
+  "forbidden_strings": [
+    "sandbox",
+    "localhost",
+    "127.0.0.1",
+    "file://",
+    "example.com",
+    "Lorem ipsum",
+    "TODO",
+    "undefined",
+    "NaN"
+  ],
+  "forbidden_claims": [
+    "수익 보장",
+    "원금 보장",
+    "무조건 오른다",
+    "확실한 매수"
+  ]
+}

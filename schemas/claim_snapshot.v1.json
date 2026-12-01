@@ -1,0 +1,346 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "stock-broadcast-catchup/claim-snapshot/v1",
+  "title": "판단 스냅샷 (Claim Snapshot) v1",
+  "description": "브리핑에서 추출한 단일 판단 주장. 한 번 기록되면 수정하지 않고, 정정이 필요하면 supersedes로 새 버전을 만든다. 채점 결과는 이 파일에 쓰지 않고 scoreboard/outcomes.jsonl에 append한다. 실제 저장 위치: market-briefs/morning-0600/scoreboard/claims/YYYY-MM-DD.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "claim_id",
+    "source",
+    "decision_at",
+    "as_of",
+    "claim_kind",
+    "instrument",
+    "direction",
+    "horizon",
+    "quote_text",
+    "extractor"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "claim_id": {
+      "type": "string",
+      "pattern": "^clm-[0-9a-f]{16}$",
+      "description": "canonical JSON(정렬·공백 제거)의 sha256 앞 16자리. 같은 주장을 두 번 추출해도 같은 id가 나온다."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "repo",
+        "path",
+        "commit_sha",
+        "channel"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "BRIEF",
+            "DECISION",
+            "SIGNAL"
+          ]
+        },
+        "repo": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{7,40}$"
+        },
+        "channel": {
+          "type": "string",
+          "description": "예: morning-0600, night, telegram, debate"
+        },
+        "permalink": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "decision_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "판단이 확정된 시각(tz 포함, KST 권장). 이 시각 이후에 알려진 정보는 채점에도 근거로 쓰지 않는다."
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date-time",
+      "description": "판단에 실제로 사용한 자료의 기준시각(DATA CUT). decision_at 이하여야 한다."
+    },
+    "claim_kind": {
+      "enum": [
+        "FACT",
+        "CHECK",
+        "DIRECTIONAL",
+        "CONDITIONAL",
+        "ACTION"
+      ],
+      "description": "FACT=수치·일정 사실, CHECK=기준값 방어/이탈, DIRECTIONAL=방향·상대강도 예측, CONDITIONAL=조건→대응, ACTION=실행 지침(채점 대상 아님)"
+    },
+    "instrument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "market",
+        "symbol"
+      ],
+      "properties": {
+        "market": {
+          "enum": [
+            "KRX",
+            "US",
+            "BITHUMB",
+            "MACRO"
+          ]
+        },
+        "symbol": {
+          "type": "string",
+          "description": "KRX:6자리, US:티커, BITHUMB:KRW-BTC, MACRO:USD/KRW 등"
+        },
+        "name": {
+          "type": "string"
+        },
+        "yahoo_symbol": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "채점용 시세 소스 심볼. 예: ^KS11, 000660.KS"
+        }
+      }
+    },
+    "direction": {
+      "enum": [
+        "UP",
+        "DOWN",
+        "FLAT",
+        "AT_OR_ABOVE",
+        "AT_OR_BELOW",
+        "RELATIVE_UP",
+        "RELATIVE_DOWN",
+        "NONE"
+      ],
+      "description": "NONE은 가격 방향을 주장하지 않는 기록(CONDITIONAL/ACTION/FACT에서 사용)"
+    },
+    "level": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "CHECK 전용. 기준값(10진 문자열). 숫자 부동소수 오차를 피하려고 문자열로 저장한다."
+    },
+    "target": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stop": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "price_type",
+        "session_rule"
+      ],
+      "properties": {
+        "price_type": {
+          "enum": [
+            "NEXT_SESSION_OPEN",
+            "SESSION_CLOSE",
+            "NONE"
+          ]
+        },
+        "session_rule": {
+          "enum": [
+            "FIRST_SESSION_ON_OR_AFTER_DECISION",
+            "FIRST_SESSION_AFTER_DECISION",
+            "SAME_SESSION_IF_BEFORE_OPEN"
+          ],
+          "description": "장 마감 후 발행이면 그날 종가 체결을 인정하지 않는다(docs/18 §4)."
+        },
+        "price": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "기록 시점에는 null. 채점 시 실제 값은 outcomes에 남긴다."
+        }
+      }
+    },
+    "measure": {
+      "enum": [
+        "ENTRY_TO_EXIT",
+        "OPEN_VS_PRIOR_CLOSE",
+        "SESSION_CLOSE_LEVEL"
+      ],
+      "default": "ENTRY_TO_EXIT",
+      "description": "ENTRY_TO_EXIT=진입가→만기 종가, OPEN_VS_PRIOR_CLOSE=갭 방향(전일 종가→당일 시가), SESSION_CLOSE_LEVEL=해당 세션 종가와 기준값 비교(CHECK 전용)"
+    },
+    "horizon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unit",
+        "value"
+      ],
+      "properties": {
+        "unit": {
+          "enum": [
+            "SESSION",
+            "CALENDAR_DAY"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 252
+        }
+      }
+    },
+    "benchmark": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "symbol",
+        "kind"
+      ],
+      "properties": {
+        "symbol": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "INDEX",
+            "SECTOR",
+            "PAIR",
+            "CASH"
+          ]
+        },
+        "yahoo_symbol": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "cost_bps": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0,
+      "description": "왕복 비용(bps). 채점 시 차감. 브리핑 채점은 0, 모의·실거래 경로는 실제 비용."
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "url"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "published_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "observed_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "description": "근거 출처. 비어 있으면 채점은 하되 '근거 없음' 플래그를 남긴다."
+    },
+    "quote_text": {
+      "type": "string",
+      "minLength": 4,
+      "description": "원문에서 그대로 인용한 문장. 사후에 '무엇을 주장했는지' 재구성할 수 있어야 한다."
+    },
+    "extractor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "version"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "manual",
+            "rule",
+            "model"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "needs_human_review": {
+          "type": "boolean",
+          "default": false
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "정정 시 이전 claim_id"
+    },
+    "as_of_basis": {
+      "enum": [
+        "DATA_CUT",
+        "DECISION_ASSUMED"
+      ],
+      "description": "as_of를 어디서 얻었는지. DATA_CUT이면 브리핑의 기준 시각, DECISION_ASSUMED면 기준 시각 표기가 없어 발행 시각을 그대로 쓴 추정값이다(게이트 S03이 함께 지적한다)."
+    }
+  }
+}

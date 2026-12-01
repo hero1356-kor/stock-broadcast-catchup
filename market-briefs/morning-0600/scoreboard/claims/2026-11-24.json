@@ -1,0 +1,149 @@
+[
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-24-0530.html",
+   "commit_sha": "5e3162e0c5edd5c2939577eb40fc28d0b42fd037",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-24T05:30:00+09:00",
+  "as_of": "2026-11-24T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "방향 어구 기반 후보. 기준 문장 확인 필요"
+  },
+  "supersedes": null,
+  "claim_kind": "DIRECTIONAL",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "UP",
+  "level": null,
+  "measure": "OPEN_VS_PRIOR_CLOSE",
+  "entry": {
+   "price_type": "NEXT_SESSION_OPEN",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "quote_text": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "claim_id": "clm-f42d9ddabac5083a",
+  "as_of_basis": "DATA_CUT"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-24-0530.html",
+   "commit_sha": "5e3162e0c5edd5c2939577eb40fc28d0b42fd037",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-24T05:30:00+09:00",
+  "as_of": "2026-11-24T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "방향 어구 기반 후보. 기준 문장 확인 필요"
+  },
+  "supersedes": null,
+  "claim_kind": "DIRECTIONAL",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "UP",
+  "level": null,
+  "measure": "OPEN_VS_PRIOR_CLOSE",
+  "entry": {
+   "price_type": "NEXT_SESSION_OPEN",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "quote_text": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+  "horizon": {
+   "unit": "SESSION",
+   "value": 5
+  },
+  "claim_id": "clm-5319f65924fcee91",
+  "as_of_basis": "DATA_CUT"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-24-0530.html",
+   "commit_sha": "5e3162e0c5edd5c2939577eb40fc28d0b42fd037",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-24T05:30:00+09:00",
+  "as_of": "2026-11-24T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "방향 어구 기반 후보. 기준 문장 확인 필요"
+  },
+  "supersedes": null,
+  "claim_kind": "DIRECTIONAL",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "UP",
+  "level": null,
+  "measure": "OPEN_VS_PRIOR_CLOSE",
+  "entry": {
+   "price_type": "NEXT_SESSION_OPEN",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "quote_text": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+  "horizon": {
+   "unit": "SESSION",
+   "value": 20
+  },
+  "claim_id": "clm-c6d8ed08c3851b3c",
+  "as_of_basis": "DATA_CUT"
+ }
+]

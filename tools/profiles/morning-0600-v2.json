@@ -1,0 +1,71 @@
+{
+  "name": "morning-0600-v2",
+  "description": "2026-09-05~2026-12-01 오전 6시 브리핑 양식. 섹션 번호 없이 이름만 쓰고, 상단에 장문 헤드라인(h2)이 온다. Sources는 제목이 아니라 본문 목록이다. 2026-12-02부터 맨 끝에 '10 판단 채점표'(자동 채점 블록)가 붙으므로 허용 섹션에 넣었다.",
+  "filename_pattern": "^\\d{4}-\\d{2}-\\d{2}-\\d{4}$",
+  "min_html_bytes": 10000,
+  "min_txt_chars": 400,
+  "status_file": "status.json",
+  "required_sections": [
+    {
+      "name": "Overnight Snapshot",
+      "pattern": "Overnight Snapshot"
+    },
+    {
+      "name": "Why It Moved",
+      "pattern": "Why It Moved"
+    },
+    {
+      "name": "AI · Semiconductor Check",
+      "pattern": "AI\\s*·\\s*Semiconductor\\s*Check"
+    },
+    {
+      "name": "Cross Asset",
+      "pattern": "Cross Asset"
+    },
+    {
+      "name": "Korea Open Preview",
+      "pattern": "Korea Open Preview"
+    },
+    {
+      "name": "06 Scenario & Action",
+      "pattern": "Scenario\\s*&\\s*Action"
+    },
+    {
+      "name": "07 Watch",
+      "pattern": "^Watch$"
+    },
+    {
+      "name": "핵심 결론",
+      "pattern": "^핵심 결론"
+    },
+    {
+      "name": "08 Today Checklist",
+      "pattern": "Today Checklist"
+    }
+  ],
+  "allowed_extra_sections": [
+    "RTL\\s*·\\s*EDA Tech Radar",
+    "AI\\s*·\\s*Semiconductor",
+    "Sources",
+    "검증 출처",
+    "종합 판단",
+    "^10\\b"
+  ],
+  "forbidden_strings": [
+    "sandbox",
+    "localhost",
+    "127.0.0.1",
+    "file://",
+    "example.com",
+    "Lorem ipsum",
+    "TODO",
+    "undefined",
+    "NaN"
+  ],
+  "forbidden_claims": [
+    "수익 보장",
+    "원금 보장",
+    "무조건 오른다",
+    "확실한 매수"
+  ]
+}

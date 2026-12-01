@@ -1,0 +1,198 @@
+[
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-19-0530.html",
+   "commit_sha": "6f009d9984e91f363250cc371fc316afdf99e58d",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-19T05:30:00+09:00",
+  "as_of": "2026-11-19T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "5000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+  "claim_id": "clm-78703f6c71a76536",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-19-0530.html",
+   "commit_sha": "6f009d9984e91f363250cc371fc316afdf99e58d",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-19T05:30:00+09:00",
+  "as_of": "2026-11-19T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "005930",
+   "name": "삼성전자",
+   "yahoo_symbol": "005930.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "190000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+  "claim_id": "clm-87be087168addea1",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-19-0530.html",
+   "commit_sha": "6f009d9984e91f363250cc371fc316afdf99e58d",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-19T05:30:00+09:00",
+  "as_of": "2026-11-19T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "000660",
+   "name": "SK하이닉스",
+   "yahoo_symbol": "000660.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "1100000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+  "claim_id": "clm-24a32c858f384dcd",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-11-19-0530.html",
+   "commit_sha": "6f009d9984e91f363250cc371fc316afdf99e58d",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-11-19T05:30:00+09:00",
+  "as_of": "2026-11-19T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "MACRO",
+   "symbol": "KRW=X",
+   "name": "USD/KRW",
+   "yahoo_symbol": "KRW=X"
+  },
+  "direction": "AT_OR_BELOW",
+  "level": "1340",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+  "claim_id": "clm-8334ec3a0cb2f214",
+  "as_of_basis": "DECISION_ASSUMED"
+ }
+]

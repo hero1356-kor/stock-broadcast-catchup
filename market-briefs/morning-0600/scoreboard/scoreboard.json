@@ -1,0 +1,727 @@
+{
+ "schema": "brief-scoreboard.v1",
+ "date_kst": "2026-12-02",
+ "channel": "morning-0600",
+ "briefs": [
+  {
+   "date": "2026-11-19",
+   "file": "2026-11-19-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-20",
+   "file": "2026-11-20-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-21",
+   "file": "2026-11-21-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-22",
+   "file": "2026-11-22-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-23",
+   "file": "2026-11-23-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-24",
+   "file": "2026-11-24-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-25",
+   "file": "2026-11-25-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-27",
+   "file": "2026-11-27-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-28",
+   "file": "2026-11-28-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-29",
+   "file": "2026-11-29-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-11-30",
+   "file": "2026-11-30-0532.html",
+   "txt": true
+  },
+  {
+   "date": "2026-12-01",
+   "file": "2026-12-01-0530.html",
+   "txt": true
+  },
+  {
+   "date": "2026-12-02",
+   "file": "2026-12-02-0530.html",
+   "txt": true
+  }
+ ],
+ "gates": {
+  "latest": {
+   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-02-0530.html",
+   "status": "FAIL",
+   "content_status": "FAIL",
+   "checks": [
+    {
+     "rule": "F03",
+     "status": "PASS",
+     "message": "파일명 규칙 일치: 2026-12-02-0530",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "F01",
+     "status": "PASS",
+     "message": "HTML 42,574B",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "F02",
+     "status": "PASS",
+     "message": "TXT 1095자",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "S01",
+     "status": "PASS",
+     "message": "필수 섹션 12개 순서 일치",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "S02",
+     "status": "PASS",
+     "message": "금지 문자열 없음",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "C01",
+     "status": "PASS",
+     "message": "수익 보장 표현 없음",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "S03",
+     "status": "FAIL",
+     "message": "DATA CUT 메타데이터 없음",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "S04",
+     "status": "PASS",
+     "message": "결론 블록 있음",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "L01",
+     "status": "PASS",
+     "message": "외부 링크 29개 모두 https",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "L02",
+     "status": "UNKNOWN",
+     "message": "링크 생존 검사 미실행(--check-links)",
+     "evidence": [],
+     "optional": true
+    },
+    {
+     "rule": "T01",
+     "status": "PASS",
+     "message": "TXT 날짜 '12월 2일' 일치",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "T02",
+     "status": "PASS",
+     "message": "TXT 시각 오전 5시 31분 (차이 1분)",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "N01",
+     "status": "PASS",
+     "message": "빈 값 0개·미확정 표기 규칙 확인",
+     "evidence": [],
+     "optional": false
+    },
+    {
+     "rule": "F04",
+     "status": "FAIL",
+     "message": "status.json이 최신 브리핑이 아님: date_kst=2026-09-04 vs 2026-12-02",
+     "evidence": [
+      "archive: market-briefs/morning-0600/2026-09-04-0530.html"
+     ],
+     "optional": false
+    }
+   ],
+   "date": "2026-12-02",
+   "file": "2026-12-02-0530.html"
+  },
+  "history": {
+   "2026-11-25": {
+    "status": "FAIL",
+    "content_status": "PASS"
+   },
+   "2026-11-27": {
+    "status": "FAIL",
+    "content_status": "PASS"
+   },
+   "2026-11-28": {
+    "status": "FAIL",
+    "content_status": "FAIL"
+   },
+   "2026-11-29": {
+    "status": "FAIL",
+    "content_status": "FAIL"
+   },
+   "2026-11-30": {
+    "status": "FAIL",
+    "content_status": "FAIL"
+   },
+   "2026-12-01": {
+    "status": "FAIL",
+    "content_status": "PASS"
+   },
+   "2026-12-02": {
+    "status": "FAIL",
+    "content_status": "FAIL"
+   }
+  }
+ },
+ "summary": {
+  "CHECK": {
+   "total": 20,
+   "graded": 20,
+   "hit": 5,
+   "miss": 15,
+   "pending": 0,
+   "not_evaluable": 0,
+   "skipped": 0
+  },
+  "DIRECTIONAL": {
+   "total": 6,
+   "graded": 2,
+   "hit": 2,
+   "miss": 0,
+   "pending": 4,
+   "not_evaluable": 0,
+   "skipped": 0
+  }
+ },
+ "graded_total": 22,
+ "rows": {
+  "CHECK": [
+   {
+    "claim_id": "clm-78703f6c71a76536",
+    "brief_date": "2026-11-19",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "5000",
+    "horizon": 1,
+    "quote": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": 5137.89,
+    "gross": 5137.89,
+    "exit_date": "2026-11-19",
+    "text": "KOSPI ≥ 5,000 · 실제 5,137.89 (기준 대비 +2.76%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-87be087168addea1",
+    "brief_date": "2026-11-19",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "190000",
+    "horizon": 1,
+    "quote": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": 196900.0,
+    "gross": 196900.0,
+    "exit_date": "2026-11-19",
+    "text": "삼성전자 ≥ 190,000 · 실제 196,900 (기준 대비 +3.63%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-24a32c858f384dcd",
+    "brief_date": "2026-11-19",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1100000",
+    "horizon": 1,
+    "quote": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": 1183000.0,
+    "gross": 1183000.0,
+    "exit_date": "2026-11-19",
+    "text": "SK하이닉스 ≥ 1,100,000 · 실제 1,183,000 (기준 대비 +7.55%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-8334ec3a0cb2f214",
+    "brief_date": "2026-11-19",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1340",
+    "horizon": 1,
+    "quote": "KOSPI 5,000·Samsung Electronics 19만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": 1330.4000244140625,
+    "gross": 1330.400024,
+    "exit_date": "2026-11-19",
+    "text": "USD/KRW ≤ 1,340 · 실제 1,330.40 (기준 대비 -0.72%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-243d85c28938bc6e",
+    "brief_date": "2026-11-20",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "5100",
+    "horizon": 1,
+    "quote": "KOSPI 5,100·Samsung Electronics 19만5천원·SK hynix 한국 본주 115만원·USD/KRW 1,335원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 4869.96,
+    "gross": 4869.96,
+    "exit_date": "2026-11-20",
+    "text": "KOSPI ≥ 5,100 · 실제 4,869.96 (기준 대비 -4.51%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-23932f1b0c743d31",
+    "brief_date": "2026-11-20",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "195000",
+    "horizon": 1,
+    "quote": "KOSPI 5,100·Samsung Electronics 19만5천원·SK hynix 한국 본주 115만원·USD/KRW 1,335원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 183100.0,
+    "gross": 183100.0,
+    "exit_date": "2026-11-20",
+    "text": "삼성전자 ≥ 195,000 · 실제 183,100 (기준 대비 -6.10%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-f0e68458aa98e013",
+    "brief_date": "2026-11-20",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1150000",
+    "horizon": 1,
+    "quote": "KOSPI 5,100·Samsung Electronics 19만5천원·SK hynix 한국 본주 115만원·USD/KRW 1,335원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1113000.0,
+    "gross": 1113000.0,
+    "exit_date": "2026-11-20",
+    "text": "SK하이닉스 ≥ 1,150,000 · 실제 1,113,000 (기준 대비 -3.22%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-4c395ee5e1f693b1",
+    "brief_date": "2026-11-20",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1335",
+    "horizon": 1,
+    "quote": "KOSPI 5,100·Samsung Electronics 19만5천원·SK hynix 한국 본주 115만원·USD/KRW 1,335원을 방어하는가.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": 1334.7900390625,
+    "gross": 1334.790039,
+    "exit_date": "2026-11-20",
+    "text": "USD/KRW ≤ 1,335 · 실제 1,334.79 (기준 대비 -0.02%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-fcec294e65bab570",
+    "brief_date": "2026-11-21",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "4900",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 4708.54,
+    "gross": 4708.54,
+    "exit_date": "2026-11-23",
+    "text": "KOSPI ≥ 4,900 · 실제 4,708.54 (기준 대비 -3.91%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-21ad7d2b9acd4d87",
+    "brief_date": "2026-11-21",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "180000",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 177500.0,
+    "gross": 177500.0,
+    "exit_date": "2026-11-23",
+    "text": "삼성전자 ≥ 180,000 · 실제 177,500 (기준 대비 -1.39%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-df2618d6bbf9ef5c",
+    "brief_date": "2026-11-21",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1100000",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1085000.0,
+    "gross": 1085000.0,
+    "exit_date": "2026-11-23",
+    "text": "SK하이닉스 ≥ 1,100,000 · 실제 1,085,000 (기준 대비 -1.36%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-c9d21c6d5520431c",
+    "brief_date": "2026-11-21",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1340",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1344.31005859375,
+    "gross": 1344.310059,
+    "exit_date": "2026-11-23",
+    "text": "USD/KRW ≤ 1,340 · 실제 1,344.31 (기준 대비 +0.32%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-447bff8848d54475",
+    "brief_date": "2026-11-22",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "4900",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 4708.54,
+    "gross": 4708.54,
+    "exit_date": "2026-11-23",
+    "text": "KOSPI ≥ 4,900 · 실제 4,708.54 (기준 대비 -3.91%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-0ed59051c8a955db",
+    "brief_date": "2026-11-22",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "180000",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 177500.0,
+    "gross": 177500.0,
+    "exit_date": "2026-11-23",
+    "text": "삼성전자 ≥ 180,000 · 실제 177,500 (기준 대비 -1.39%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-be01d3d0f6740903",
+    "brief_date": "2026-11-22",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1100000",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1085000.0,
+    "gross": 1085000.0,
+    "exit_date": "2026-11-23",
+    "text": "SK하이닉스 ≥ 1,100,000 · 실제 1,085,000 (기준 대비 -1.36%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-617c94d057ddb710",
+    "brief_date": "2026-11-22",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1340",
+    "horizon": 1,
+    "quote": "KOSPI 4,900·Samsung Electronics 18만원·SK hynix 한국 본주 110만원·USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1344.31005859375,
+    "gross": 1344.310059,
+    "exit_date": "2026-11-23",
+    "text": "USD/KRW ≤ 1,340 · 실제 1,344.31 (기준 대비 +0.32%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-b91b2105456e2a1c",
+    "brief_date": "2026-11-23",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "4800",
+    "horizon": 1,
+    "quote": "KOSPI 4,800·4,900, Samsung Electronics 18만원, SK hynix 한국 본주 110만원, USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 4708.54,
+    "gross": 4708.54,
+    "exit_date": "2026-11-23",
+    "text": "KOSPI ≥ 4,800 · 실제 4,708.54 (기준 대비 -1.91%)",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-3bc7991f39568f55",
+    "brief_date": "2026-11-23",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "180000",
+    "horizon": 1,
+    "quote": "KOSPI 4,800·4,900, Samsung Electronics 18만원, SK hynix 한국 본주 110만원, USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 177500.0,
+    "gross": 177500.0,
+    "exit_date": "2026-11-23",
+    "text": "삼성전자 ≥ 180,000 · 실제 177,500 (기준 대비 -1.39%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-ffea464cd5217014",
+    "brief_date": "2026-11-23",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1100000",
+    "horizon": 1,
+    "quote": "KOSPI 4,800·4,900, Samsung Electronics 18만원, SK hynix 한국 본주 110만원, USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1085000.0,
+    "gross": 1085000.0,
+    "exit_date": "2026-11-23",
+    "text": "SK하이닉스 ≥ 1,100,000 · 실제 1,085,000 (기준 대비 -1.36%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-6ab77dcc4e834f36",
+    "brief_date": "2026-11-23",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1340",
+    "horizon": 1,
+    "quote": "KOSPI 4,800·4,900, Samsung Electronics 18만원, SK hynix 한국 본주 110만원, USD/KRW 1,340원을 지키는가.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1344.31005859375,
+    "gross": 1344.310059,
+    "exit_date": "2026-11-23",
+    "text": "USD/KRW ≤ 1,340 · 실제 1,344.31 (기준 대비 +0.32%)",
+    "needs_human_review": false
+   }
+  ],
+  "DIRECTIONAL": [
+   {
+    "claim_id": "clm-f42d9ddabac5083a",
+    "brief_date": "2026-11-24",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 1,
+    "quote": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": null,
+    "gross": 0.036449,
+    "exit_date": "2026-11-24",
+    "text": "KOSPI 상승 1세션 · 실제 +3.64%",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-5319f65924fcee91",
+    "brief_date": "2026-11-24",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 5,
+    "quote": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
+    "actual": null,
+    "gross": 0.069877,
+    "exit_date": "2026-11-30",
+    "text": "KOSPI 상승 5세션 · 실제 +6.99%",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-c6d8ed08c3851b3c",
+    "brief_date": "2026-11-24",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 20,
+    "quote": "한국장은 강한 반등 출발이 예상되지만, 첫 30분 외국인 수급과 반도체 갭 유지가 확인되기 전에는 추격보다 눌림 대응이 낫다.",
+    "status": "PENDING",
+    "verdict": "대기·기간 미도달",
+    "reason_code": "HORIZON_NOT_REACHED",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "KOSPI 상승 20세션",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-30c2838753c969c5",
+    "brief_date": "2026-12-02",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 1,
+    "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "KOSPI 상승 1세션",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-b622a5933dca4fc7",
+    "brief_date": "2026-12-02",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 5,
+    "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "KOSPI 상승 5세션",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-206114791e642c79",
+    "brief_date": "2026-12-02",
+    "kind": "DIRECTIONAL",
+    "instrument": "KOSPI",
+    "direction": "UP",
+    "level": null,
+    "horizon": 20,
+    "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "KOSPI 상승 20세션",
+    "needs_human_review": true
+   }
+  ]
+ },
+ "price": {
+  "source": "yahoo-chart-v8",
+  "sources": [
+   "naver-sise-json",
+   "yahoo-chart-v8"
+  ],
+  "fetched_at": "2026-12-01T22:49:13+00:00",
+  "symbols": [
+   "000660.KS",
+   "005930.KS",
+   "KRW=X",
+   "^KS11"
+  ],
+  "errors": {}
+ },
+ "notes": [
+  "가격으로 채점할 주장이 추출되지 않은 브리핑: 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01 — 이 날짜들에는 '가격 기준' 행이 없고, 핵심 결론도 방향 단정이 아니라 조건·확인 지침이라 억지로 주장으로 바꾸지 않았습니다.",
+  "status.json의 date_kst가 2026-09-04에 멈춰 있습니다(발행기 쪽 갱신 누락). 브리핑 본문 판정과 분리해 표시합니다."
+ ]
+}
