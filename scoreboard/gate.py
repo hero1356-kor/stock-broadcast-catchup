@@ -99,11 +99,22 @@ def strip_tags(html: str) -> str:
 
 
 def section_titles(html: str) -> list[str]:
-    """문서 순서대로 섹션 제목을 모은다(h2 + 결론 블록 라벨)."""
+    """문서 순서대로 섹션 제목을 모은다(h2 + 결론 블록 라벨 + Editorial C 구조)."""
     marks: list[tuple[int, str]] = []
+    num_spans = [
+        (m.start(), m.end(), m.group(1).strip())
+        for m in re.finditer(r'<span[^>]*class=["\']num["\'][^>]*>(\d+)</span>', html)
+    ]
     for match in re.finditer(r"<h2[^>]*>(.*?)</h2>", html, flags=re.S):
-        marks.append((match.start(), strip_tags(match.group(1)).replace("\n", " ").strip()))
+        title = strip_tags(match.group(1)).replace("\n", " ").strip()
+        prefix = next((n for _, end, n in num_spans if 0 <= match.start() - end <= 10), "")
+        full = f"{prefix} {title}".strip() if prefix and not title.startswith(prefix) else title
+        marks.append((match.start(), full))
+    for match in re.finditer(r"<h3[^>]*>\s*(상승 요인|위험 요인)\s*</h3>", html):
+        marks.append((match.start(), match.group(1).strip()))
     for match in re.finditer(r"""class=["'](?:label|eyebrow)["'][^>]*>\s*(핵심 결론[^<]*)<""", html):
+        marks.append((match.start(), match.group(1).strip()))
+    for match in re.finditer(r"<b[^>]*>\s*(핵심 결론|Sources)\s*</b>", html):
         marks.append((match.start(), match.group(1).strip()))
     marks.sort()
     return [title for _, title in marks]
@@ -217,7 +228,7 @@ def check_forbidden(report: Report, html: str, text: str, profile: dict) -> None
 
 def check_datacut(report: Report, html: str, path: Path) -> None:
     text = strip_tags(html)
-    found = re.search(r"DATA CUT\s*[·:]\s*(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})", text)
+    found = re.search(r"DATA CUT\s*[·:]?\s*(\d{4}-\d{2}-\d{2})\s+(\d{2}:\d{2})", text)
     if not found:
         report.add("S03", "FAIL", "DATA CUT 메타데이터 없음")
         return

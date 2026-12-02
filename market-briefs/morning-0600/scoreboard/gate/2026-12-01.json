@@ -1,7 +1,7 @@
 {
  "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-01-0530.html",
  "status": "FAIL",
- "content_status": "PASS",
+ "content_status": "FAIL",
  "checks": [
   {
    "rule": "F03",
@@ -26,9 +26,21 @@
   },
   {
    "rule": "S01",
-   "status": "PASS",
-   "message": "필수 섹션 9개 순서 일치",
-   "evidence": [],
+   "status": "FAIL",
+   "message": "필수 섹션 누락: 07 Watch",
+   "evidence": [
+    "AI·메모리로 위험선호가 되살아났지만, 미국장은 아직 마감 전이고 한국은 현물 매수와 선물 매도가 엇갈린다. 오늘은 반도체 강세의 지속 여부보다 수급의 질을 먼저 확인할 구간이다.",
+    "01 Overnight Snapshot",
+    "02 Why It Moved",
+    "03 AI · Semiconductor Check",
+    "04 Cross Asset",
+    "05 Korea Open Preview",
+    "06 Scenario & Action",
+    "07 Watch",
+    "핵심 결론",
+    "08 Today Checklist",
+    "09 RTL · EDA Tech Radar"
+   ],
    "optional": false
   },
   {

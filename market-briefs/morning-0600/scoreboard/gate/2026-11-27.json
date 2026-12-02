@@ -1,7 +1,7 @@
 {
  "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-11-27-0530.html",
  "status": "FAIL",
- "content_status": "PASS",
+ "content_status": "FAIL",
  "checks": [
   {
    "rule": "F03",
@@ -26,9 +26,21 @@
   },
   {
    "rule": "S01",
-   "status": "PASS",
-   "message": "필수 섹션 9개 순서 일치",
-   "evidence": [],
+   "status": "FAIL",
+   "message": "필수 섹션 누락: 07 Watch",
+   "evidence": [
+    "Dell의 기록적 AI 서버 수요는 메모리 사이클을 지지하지만, 동남아 출하 중단과 AI 인프라 부채 우려가 겹쳤다. 한국 반도체는 추격보다 외국인 수급 확인이 먼저다.",
+    "01 Overnight Snapshot",
+    "02 Why It Moved",
+    "03 AI·Semiconductor Check",
+    "04 Cross Asset",
+    "05 Korea Open Preview",
+    "06 Scenario & Action",
+    "07 Watch",
+    "핵심 결론",
+    "08 Today Checklist",
+    "09 RTL·EDA Tech Radar"
+   ],
    "optional": false
   },
   {

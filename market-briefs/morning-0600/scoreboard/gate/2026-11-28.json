@@ -26,9 +26,21 @@
   },
   {
    "rule": "S01",
-   "status": "PASS",
-   "message": "필수 섹션 9개 순서 일치",
-   "evidence": [],
+   "status": "FAIL",
+   "message": "필수 섹션 누락: 07 Watch",
+   "evidence": [
+    "미국은 휴일 단축 거래에서 기술주 저가 매수로 반등했지만, 높은 장기금리와 AI 투자 회수 논란은 남아 있다. 한국은 정책 기대와 외국인 현물 매수로 급반등했으나, 선물 매도와 얇은 미국 거래량을 감안하면 월요일 추격매수보다 수급 재확인이 우선이다.",
+    "01 Overnight Snapshot",
+    "02 Why It Moved",
+    "03 AI · Semiconductor Check",
+    "04 Cross Asset",
+    "05 Korea Open Preview",
+    "06 Scenario & Action",
+    "07 Watch",
+    "핵심 결론",
+    "08 Today Checklist",
+    "09 RTL · EDA Tech Radar"
+   ],
    "optional": false
   },
   {
@@ -48,7 +60,7 @@
   {
    "rule": "S03",
    "status": "FAIL",
-   "message": "DATA CUT 메타데이터 없음",
+   "message": "DATA CUT이 발행 시각보다 미래: 05:33 > 05:30",
    "evidence": [],
    "optional": false
   },

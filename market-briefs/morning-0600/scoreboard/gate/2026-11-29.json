@@ -26,9 +26,21 @@
   },
   {
    "rule": "S01",
-   "status": "PASS",
-   "message": "필수 섹션 9개 순서 일치",
-   "evidence": [],
+   "status": "FAIL",
+   "message": "필수 섹션 누락: 07 Watch",
+   "evidence": [
+    "미국은 메모리·스토리지·광통신 중심으로 되돌렸지만, 금리와 유가가 여전히 부담이다. 한국은 외국인 현물 매수와 선물 매도가 엇갈려 월요일 시초가 추격보다 수급 확인이 우선이다.",
+    "01 Overnight Snapshot",
+    "02 Why It Moved",
+    "03 AI · Semiconductor Check",
+    "04 Cross Asset",
+    "05 Korea Open Preview",
+    "06 Scenario & Action",
+    "07 Watch",
+    "핵심 결론 · CORE CONCLUSION · 2026-11-29",
+    "08 Today Checklist",
+    "09 RTL · EDA Tech Radar"
+   ],
    "optional": false
   },
   {

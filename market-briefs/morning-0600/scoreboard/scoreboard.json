@@ -1,13 +1,8 @@
 {
  "schema": "brief-scoreboard.v1",
- "date_kst": "2026-12-02",
+ "date_kst": "2026-12-03",
  "channel": "morning-0600",
  "briefs": [
-  {
-   "date": "2026-11-19",
-   "file": "2026-11-19-0530.html",
-   "txt": true
-  },
   {
    "date": "2026-11-20",
    "file": "2026-11-20-0530.html",
@@ -67,32 +62,37 @@
    "date": "2026-12-02",
    "file": "2026-12-02-0530.html",
    "txt": true
+  },
+  {
+   "date": "2026-12-03",
+   "file": "2026-12-03-0530.html",
+   "txt": true
   }
  ],
  "gates": {
   "latest": {
-   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-02-0530.html",
+   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-03-0530.html",
    "status": "FAIL",
-   "content_status": "FAIL",
+   "content_status": "PASS",
    "checks": [
     {
      "rule": "F03",
      "status": "PASS",
-     "message": "파일명 규칙 일치: 2026-12-02-0530",
+     "message": "파일명 규칙 일치: 2026-12-03-0530",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 42,574B",
+     "message": "HTML 14,916B",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F02",
      "status": "PASS",
-     "message": "TXT 1095자",
+     "message": "TXT 1108자",
      "evidence": [],
      "optional": false
     },
@@ -119,8 +119,8 @@
     },
     {
      "rule": "S03",
-     "status": "FAIL",
-     "message": "DATA CUT 메타데이터 없음",
+     "status": "PASS",
+     "message": "DATA CUT 2026-12-03 05:30 (발행 대비 0분)",
      "evidence": [],
      "optional": false
     },
@@ -134,7 +134,7 @@
     {
      "rule": "L01",
      "status": "PASS",
-     "message": "외부 링크 29개 모두 https",
+     "message": "외부 링크 8개 모두 https",
      "evidence": [],
      "optional": false
     },
@@ -148,14 +148,14 @@
     {
      "rule": "T01",
      "status": "PASS",
-     "message": "TXT 날짜 '12월 2일' 일치",
+     "message": "TXT 날짜 '12월 3일' 일치",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "T02",
      "status": "PASS",
-     "message": "TXT 시각 오전 5시 31분 (차이 1분)",
+     "message": "TXT 시각 오전 5시 30분 (차이 0분)",
      "evidence": [],
      "optional": false
     },
@@ -169,24 +169,20 @@
     {
      "rule": "F04",
      "status": "FAIL",
-     "message": "status.json이 최신 브리핑이 아님: date_kst=2026-09-04 vs 2026-12-02",
+     "message": "status.json이 최신 브리핑이 아님: date_kst=2026-09-04 vs 2026-12-03",
      "evidence": [
       "archive: market-briefs/morning-0600/2026-09-04-0530.html"
      ],
      "optional": false
     }
    ],
-   "date": "2026-12-02",
-   "file": "2026-12-02-0530.html"
+   "date": "2026-12-03",
+   "file": "2026-12-03-0530.html"
   },
   "history": {
-   "2026-11-25": {
-    "status": "FAIL",
-    "content_status": "PASS"
-   },
    "2026-11-27": {
     "status": "FAIL",
-    "content_status": "PASS"
+    "content_status": "FAIL"
    },
    "2026-11-28": {
     "status": "FAIL",
@@ -202,11 +198,15 @@
    },
    "2026-12-01": {
     "status": "FAIL",
-    "content_status": "PASS"
+    "content_status": "FAIL"
    },
    "2026-12-02": {
     "status": "FAIL",
     "content_status": "FAIL"
+   },
+   "2026-12-03": {
+    "status": "FAIL",
+    "content_status": "PASS"
    }
   }
  },
@@ -222,15 +222,15 @@
   },
   "DIRECTIONAL": {
    "total": 6,
-   "graded": 2,
-   "hit": 2,
+   "graded": 3,
+   "hit": 3,
    "miss": 0,
-   "pending": 4,
+   "pending": 3,
    "not_evaluable": 0,
    "skipped": 0
   }
  },
- "graded_total": 22,
+ "graded_total": 23,
  "rows": {
   "CHECK": [
    {
@@ -658,13 +658,13 @@
     "level": null,
     "horizon": 1,
     "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
-    "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
+    "status": "GRADED",
+    "verdict": "적중",
+    "reason_code": null,
     "actual": null,
-    "gross": null,
-    "exit_date": null,
-    "text": "KOSPI 상승 1세션",
+    "gross": 0.018656,
+    "exit_date": "2026-12-02",
+    "text": "KOSPI 상승 1세션 · 실제 +1.87%",
     "needs_human_review": true
    },
    {
@@ -677,8 +677,8 @@
     "horizon": 5,
     "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
     "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
+    "verdict": "대기·기간 미도달",
+    "reason_code": "HORIZON_NOT_REACHED",
     "actual": null,
     "gross": null,
     "exit_date": null,
@@ -695,8 +695,8 @@
     "horizon": 20,
     "quote": "한국장은 우호적 출발 가능성이 높지만, 06:00 KST 미국 종가·야간선물 확정 전 추격은 피한다.",
     "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
+    "verdict": "대기·기간 미도달",
+    "reason_code": "HORIZON_NOT_REACHED",
     "actual": null,
     "gross": null,
     "exit_date": null,
@@ -711,7 +711,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-01T22:49:13+00:00",
+  "fetched_at": "2026-12-02T20:56:48+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
@@ -721,7 +721,7 @@
   "errors": {}
  },
  "notes": [
-  "가격으로 채점할 주장이 추출되지 않은 브리핑: 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01 — 이 날짜들에는 '가격 기준' 행이 없고, 핵심 결론도 방향 단정이 아니라 조건·확인 지침이라 억지로 주장으로 바꾸지 않았습니다.",
+  "가격으로 채점할 주장이 추출되지 않은 브리핑: 2026-11-25, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-03 — 이 날짜들에는 '가격 기준' 행이 없고, 핵심 결론도 방향 단정이 아니라 조건·확인 지침이라 억지로 주장으로 바꾸지 않았습니다.",
   "status.json의 date_kst가 2026-09-04에 멈춰 있습니다(발행기 쪽 갱신 누락). 브리핑 본문 판정과 분리해 표시합니다."
  ]
 }
