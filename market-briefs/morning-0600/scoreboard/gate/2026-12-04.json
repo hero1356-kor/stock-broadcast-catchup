@@ -1,6 +1,6 @@
 {
  "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-04-0630.html",
- "status": "PASS",
+ "status": "FAIL",
  "content_status": "PASS",
  "checks": [
   {
@@ -13,14 +13,14 @@
   {
    "rule": "F01",
    "status": "PASS",
-   "message": "HTML 14,433B",
+   "message": "HTML 17,037B",
    "evidence": [],
    "optional": false
   },
   {
    "rule": "F02",
    "status": "PASS",
-   "message": "TXT 704자",
+   "message": "TXT 1035자",
    "evidence": [],
    "optional": false
   },
@@ -96,9 +96,11 @@
   },
   {
    "rule": "F04",
-   "status": "PASS",
-   "message": "status.json date_kst 2026-12-04·ready",
-   "evidence": [],
+   "status": "FAIL",
+   "message": "status.json이 최신 브리핑이 아님: date_kst=2026-12-05 vs 2026-12-04",
+   "evidence": [
+    "archive: market-briefs/morning-0600/2026-12-05-0530.html"
+   ],
    "optional": false
   }
  ],

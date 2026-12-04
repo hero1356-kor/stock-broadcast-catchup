@@ -97,9 +97,9 @@
   {
    "rule": "F04",
    "status": "FAIL",
-   "message": "status.json이 최신 브리핑이 아님: date_kst=2026-12-04 vs 2026-12-02",
+   "message": "status.json이 최신 브리핑이 아님: date_kst=2026-12-05 vs 2026-12-02",
    "evidence": [
-    "archive: market-briefs/morning-0600/2026-12-04-0630.html"
+    "archive: market-briefs/morning-0600/2026-12-05-0530.html"
    ],
    "optional": false
   }
