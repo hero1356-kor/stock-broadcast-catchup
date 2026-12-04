@@ -331,10 +331,32 @@ def check_empty_values(report: Report, html: str) -> None:
         report.add("N01", "PASS", f"빈 값 {empties}개·미확정 표기 규칙 확인")
 
 
+BRIEF_NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-\d{4}\.html$")
+
+
+def latest_brief_day(path: Path) -> str | None:
+    """같은 폴더에서 가장 최근 브리핑 날짜. status.json은 채널 단위 포인터라 최신 브리핑만 가리킨다."""
+    days = [
+        match.group(1)
+        for match in (BRIEF_NAME_RE.match(child.name) for child in path.parent.glob("*.html"))
+        if match
+    ]
+    return max(days) if days else None
+
+
 def check_status_json(report: Report, path: Path, profile: dict) -> None:
     status_path = path.parent / profile.get("status_file", "status.json")
     if not status_path.exists():
         report.add("F04", "UNKNOWN", "status.json 없음(이 채널은 상태 파일을 쓰지 않음)")
+        return
+    newest_day = latest_brief_day(path)
+    if newest_day and newest_day != brief_day(path):
+        # 과거 브리핑: 상태 파일은 최신 브리핑을 가리키는 것이 정상이다.
+        report.add(
+            "F04",
+            "PASS",
+            f"과거 브리핑 — status.json은 최신 브리핑({newest_day}) 기준이라 이 날짜에는 신선도를 따지지 않음",
+        )
         return
     try:
         status = json.loads(status_path.read_text(encoding="utf-8"))

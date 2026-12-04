@@ -128,6 +128,19 @@ class GateTest(unittest.TestCase):
         self.assertEqual(report.status, "FAIL")
         self.assertEqual(report.content_status, "PASS")
 
+    def test_past_brief_does_not_fail_on_channel_status_pointer(self):
+        html = brief_html().replace("</body>", "<!--" + "padding " * 2000 + "--></body>")
+        older = self.write_brief(
+            html=html,
+            name="2026-11-20-0530",
+            status={"date_kst": "2026-11-21", "ready": True, "archive_html_path": "2026-11-21-0530.html"},
+        )
+        newer = self.write_brief(html=html, name="2026-11-21-0530")
+        self.assertTrue(newer.exists())
+        check = self.check(run_gate(older, PROFILES / "morning-0600-v2.json"), "F04")
+        self.assertEqual(check.status, "PASS")
+        self.assertIn("최신 브리핑", check.message)
+
     def test_txt_wrong_date_fails(self):
         path = self.write_brief(html=brief_html(), txt="11월 21일 오전 5시 30분 기준입니다. " + "문장. " * 80)
         self.assertEqual(self.check(run_gate(path, PROFILES / "morning-0600-v2.json"), "T01").status, "FAIL")
