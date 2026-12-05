@@ -85,14 +85,14 @@
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 16,427B",
+     "message": "HTML 19,031B",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F02",
      "status": "PASS",
-     "message": "TXT 709자",
+     "message": "TXT 1040자",
      "evidence": [],
      "optional": false
     },
@@ -709,7 +709,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-05T20:31:58+00:00",
+  "fetched_at": "2026-12-05T20:55:36+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
