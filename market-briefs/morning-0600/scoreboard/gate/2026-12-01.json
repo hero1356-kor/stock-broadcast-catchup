@@ -109,7 +109,7 @@
   {
    "rule": "F04",
    "status": "PASS",
-   "message": "과거 브리핑 — status.json은 최신 브리핑(2026-12-05) 기준이라 이 날짜에는 신선도를 따지지 않음",
+   "message": "과거 브리핑 — status.json은 최신 브리핑(2026-12-06) 기준이라 이 날짜에는 신선도를 따지지 않음",
    "evidence": [],
    "optional": false
   }
