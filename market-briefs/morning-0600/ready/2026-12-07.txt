@@ -1,0 +1,6 @@
+2026-12-07
+READY
+HTML: market-briefs/morning-0600/2026-12-07-0530.html
+VOICE: market-briefs/morning-0600/2026-12-07-0530.txt
+LATEST: market-briefs/morning-0600/latest.txt
+DATA_CUT: 2026-12-07 05:30 KST

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "date_kst": "2026-12-06",
+  "date_kst": "2026-12-07",
   "ready": true,
-  "generated_at_kst": "2026-12-06T05:31:55+09:00",
-  "data_cutoff_kst": "2026-12-06T05:30:00+09:00",
+  "generated_at_kst": "2026-12-07T05:31:36+09:00",
+  "data_cutoff_kst": "2026-12-07T05:30:00+09:00",
   "market_state": "closed",
-  "txt_url": "https://hero1356-kor.github.io/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-06-0530.txt",
-  "html_url": "https://hero1356-kor.github.io/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-06-0530.html",
-  "archive_txt_path": "market-briefs/morning-0600/2026-12-06-0530.txt",
-  "archive_html_path": "market-briefs/morning-0600/2026-12-06-0530.html",
+  "txt_url": "https://hero1356-kor.github.io/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-07-0530.txt",
+  "html_url": "https://hero1356-kor.github.io/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-07-0530.html",
+  "archive_txt_path": "market-briefs/morning-0600/2026-12-07-0530.txt",
+  "archive_html_path": "market-briefs/morning-0600/2026-12-07-0530.html",
   "message": "ok"
 }
