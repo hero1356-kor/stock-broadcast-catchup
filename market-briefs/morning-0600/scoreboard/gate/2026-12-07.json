@@ -13,14 +13,14 @@
   {
    "rule": "F01",
    "status": "PASS",
-   "message": "HTML 16,963B",
+   "message": "HTML 19,567B",
    "evidence": [],
    "optional": false
   },
   {
    "rule": "F02",
    "status": "PASS",
-   "message": "TXT 765자",
+   "message": "TXT 1096자",
    "evidence": [],
    "optional": false
   },
