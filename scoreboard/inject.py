@@ -5,7 +5,8 @@
 - 블록은 표식으로 감싸 재실행해도 두 번 붙지 않는다(멱등). `strip_*`으로 언제든 원본으로 되돌린다.
 - `ready/YYYY-MM-DD.txt`는 건드리지 않는다. 발행된 원본을 그대로 남겨 두면 나중에 대조할 수 있고,
   그 파일을 읽는 쪽(있다면)의 형식을 바꾸지 않는다.
-- 최신 브리핑 `latest.txt`와 그날의 `YYYY-MM-DD-HHMM.txt`는 사용자가 실제로 보는 파일이므로 채점표를 붙인다.
+- 채점표는 HTML에만 붙인다. 음성용 TXT(`latest.txt`, `YYYY-MM-DD-HHMM.txt`)는 듣는 분량이라 짧아야 하므로
+  붙이지 않는다(2026-12-08 사용자 지시). `inject_txt`는 예전 동작이 필요할 때만 쓰고, `strip_txt`로 걷어 낸다.
 """
 
 from __future__ import annotations

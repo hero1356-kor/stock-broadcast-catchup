@@ -206,16 +206,14 @@ def run_daily(
     injected: list[str] = []
     if inject and today_brief is not None:
         html_block = inject_mod.render_html_block(report, generated_at=datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
-        voice_block = inject_mod.render_voice_block(report, generated_at=datetime.now(KST).strftime("%Y-%m-%d %H:%M"))
         if not dry_run:
             if inject_mod.inject_html(today_brief, html_block):
                 injected.append(str(today_brief.relative_to(repo_root)))
-            txt = today_brief.with_suffix(".txt")
-            if txt.exists() and inject_mod.inject_txt(txt, voice_block):
-                injected.append(str(txt.relative_to(repo_root)))
-            latest = channel_dir / "latest.txt"
-            if latest.exists() and inject_mod.inject_txt(latest, voice_block):
-                injected.append(str(latest.relative_to(repo_root)))
+            # 채점표는 HTML에만 붙인다. 음성용 TXT는 읽어 주는 분량이라 짧아야 하므로
+            # 붙이지 않고, 예전에 붙어 있던 블록은 떼어 낸다(사용자 지시 2026-12-08).
+            for voice_path in (today_brief.with_suffix(".txt"), channel_dir / "latest.txt"):
+                if voice_path.exists() and inject_mod.strip_txt(voice_path):
+                    injected.append(str(voice_path.relative_to(repo_root)))
 
     return {
         "date_kst": today,

@@ -144,17 +144,27 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(report["summary"]["DIRECTIONAL"]["graded"], 1)  # 12-01 1세션 갭은 채점
         self.assertEqual(report["summary"]["DIRECTIONAL"]["pending"], 5)  # 12-02 3건 + 12-01 5·20세션
 
-    def test_daily_injects_todays_brief_and_voice_text(self):
+    def test_daily_injects_todays_brief_only_not_voice_text(self):
         self.run_once()
         html = (self.channel / "2026-12-02-0530.html").read_text(encoding="utf-8")
         self.assertEqual(html.count(HTML_BEGIN), 1)
         self.assertIn("10 판단 채점표", html)
         self.assertIn("<footer", html)
         voice = (self.channel / "2026-12-02-0530.txt").read_text(encoding="utf-8")
-        self.assertIn(VOICE_ANCHOR, voice)
-        self.assertIn("12월 2일 오전 5시 31분", voice)  # 원문은 그대로 앞에 남는다
+        self.assertNotIn(VOICE_ANCHOR, voice)  # 음성용 TXT에는 채점표를 붙이지 않는다
+        self.assertIn("12월 2일 오전 5시 31분", voice)
         latest = (self.channel / "latest.txt").read_text(encoding="utf-8")
-        self.assertIn(VOICE_ANCHOR, latest)
+        self.assertNotIn(VOICE_ANCHOR, latest)
+
+    def test_daily_strips_old_voice_scoreboard(self):
+        stale = TXT_TEMPLATE.format(month=12, day=2, hh=5, mm=31) + "\n\n" + VOICE_ANCHOR + " 예전 채점표.\n"
+        (self.channel / "2026-12-02-0530.txt").write_text(stale, encoding="utf-8")
+        (self.channel / "latest.txt").write_text(stale, encoding="utf-8")
+        self.run_once()
+        for name in ("2026-12-02-0530.txt", "latest.txt"):
+            text = (self.channel / name).read_text(encoding="utf-8")
+            self.assertNotIn(VOICE_ANCHOR, text)
+            self.assertIn("12월 2일 오전 5시 31분", text)
 
     def test_ready_copy_stays_pristine(self):
         self.run_once()
