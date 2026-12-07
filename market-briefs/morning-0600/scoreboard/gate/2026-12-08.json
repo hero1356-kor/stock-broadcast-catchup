@@ -1,0 +1,107 @@
+{
+ "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-08-0530.html",
+ "status": "PASS",
+ "content_status": "PASS",
+ "checks": [
+  {
+   "rule": "F03",
+   "status": "PASS",
+   "message": "파일명 규칙 일치: 2026-12-08-0530",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F01",
+   "status": "PASS",
+   "message": "HTML 17,339B",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F02",
+   "status": "PASS",
+   "message": "TXT 507자",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S01",
+   "status": "PASS",
+   "message": "필수 섹션 12개 순서 일치",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S02",
+   "status": "PASS",
+   "message": "금지 문자열 없음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "C01",
+   "status": "PASS",
+   "message": "수익 보장 표현 없음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S03",
+   "status": "PASS",
+   "message": "DATA CUT 2026-12-08 05:30 (발행 대비 0분)",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "S04",
+   "status": "PASS",
+   "message": "결론 블록 있음",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "L01",
+   "status": "PASS",
+   "message": "외부 링크 10개 모두 https",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "L02",
+   "status": "UNKNOWN",
+   "message": "링크 생존 검사 미실행(--check-links)",
+   "evidence": [],
+   "optional": true
+  },
+  {
+   "rule": "T01",
+   "status": "PASS",
+   "message": "TXT 날짜 '12월 8일' 일치",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "T02",
+   "status": "PASS",
+   "message": "TXT 시각 오전 5시 30분 (차이 0분)",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "N01",
+   "status": "PASS",
+   "message": "빈 값 0개·미확정 표기 규칙 확인",
+   "evidence": [],
+   "optional": false
+  },
+  {
+   "rule": "F04",
+   "status": "PASS",
+   "message": "status.json date_kst 2026-12-08·ready",
+   "evidence": [],
+   "optional": false
+  }
+ ],
+ "date": "2026-12-08",
+ "file": "2026-12-08-0530.html"
+}
