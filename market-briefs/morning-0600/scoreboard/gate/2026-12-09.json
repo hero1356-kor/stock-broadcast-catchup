@@ -97,7 +97,7 @@
   {
    "rule": "F04",
    "status": "PASS",
-   "message": "status.json date_kst 2026-12-09·ready",
+   "message": "과거 브리핑 — status.json은 최신 브리핑(2026-12-10) 기준이라 이 날짜에는 신선도를 따지지 않음",
    "evidence": [],
    "optional": false
   }
