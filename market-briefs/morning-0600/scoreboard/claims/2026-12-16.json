@@ -1,0 +1,198 @@
+[
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-16-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-16T05:30:00+09:00",
+  "as_of": "2026-12-16T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "범위 표기 [740.52, 5010.0] → 낮은 값 사용"
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "740.52",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+  "claim_id": "clm-0f62d93ce685c8b2",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-16-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-16T05:30:00+09:00",
+  "as_of": "2026-12-16T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "005930",
+   "name": "삼성전자",
+   "yahoo_symbol": "005930.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "171700",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+  "claim_id": "clm-fee83f12d02638ec",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-16-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-16T05:30:00+09:00",
+  "as_of": "2026-12-16T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "000660",
+   "name": "SK하이닉스",
+   "yahoo_symbol": "000660.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "1155000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+  "claim_id": "clm-cf01eb07affea6b0",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-16-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-16T05:30:00+09:00",
+  "as_of": "2026-12-16T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "범위 표기 [1340.0, 45385.0] → 낮은 값 사용"
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "MACRO",
+   "symbol": "KRW=X",
+   "name": "USD/KRW",
+   "yahoo_symbol": "KRW=X"
+  },
+  "direction": "AT_OR_BELOW",
+  "level": "1340",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+  "claim_id": "clm-6161afb45695a64c",
+  "as_of_basis": "DECISION_ASSUMED"
+ }
+]

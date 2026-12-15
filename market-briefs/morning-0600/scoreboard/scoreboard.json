@@ -1,13 +1,8 @@
 {
  "schema": "brief-scoreboard.v1",
- "date_kst": "2026-12-15",
+ "date_kst": "2026-12-16",
  "channel": "morning-0600",
  "briefs": [
-  {
-   "date": "2026-12-02",
-   "file": "2026-12-02-0530.html",
-   "txt": true
-  },
   {
    "date": "2026-12-03",
    "file": "2026-12-03-0530.html",
@@ -72,32 +67,37 @@
    "date": "2026-12-15",
    "file": "2026-12-15-0530.html",
    "txt": true
+  },
+  {
+   "date": "2026-12-16",
+   "file": "2026-12-16-0530.html",
+   "txt": true
   }
  ],
  "gates": {
   "latest": {
-   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-15-0530.html",
+   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-16-0530.html",
    "status": "PASS",
    "content_status": "PASS",
    "checks": [
     {
      "rule": "F03",
      "status": "PASS",
-     "message": "파일명 규칙 일치: 2026-12-15-0530",
+     "message": "파일명 규칙 일치: 2026-12-16-0530",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 23,716B",
+     "message": "HTML 24,375B",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F02",
      "status": "PASS",
-     "message": "TXT 532자",
+     "message": "TXT 485자",
      "evidence": [],
      "optional": false
     },
@@ -125,7 +125,7 @@
     {
      "rule": "S03",
      "status": "PASS",
-     "message": "DATA CUT 2026-12-15 05:30 (발행 대비 0분)",
+     "message": "DATA CUT 2026-12-16 05:30 (발행 대비 0분)",
      "evidence": [],
      "optional": false
     },
@@ -139,7 +139,7 @@
     {
      "rule": "L01",
      "status": "PASS",
-     "message": "외부 링크 18개 모두 https",
+     "message": "외부 링크 21개 모두 https",
      "evidence": [],
      "optional": false
     },
@@ -153,7 +153,7 @@
     {
      "rule": "T01",
      "status": "PASS",
-     "message": "TXT 날짜 '12월 15일' 일치",
+     "message": "TXT 날짜 '12월 16일' 일치",
      "evidence": [],
      "optional": false
     },
@@ -174,19 +174,15 @@
     {
      "rule": "F04",
      "status": "PASS",
-     "message": "status.json date_kst 2026-12-15·ready",
+     "message": "status.json date_kst 2026-12-16·ready",
      "evidence": [],
      "optional": false
     }
    ],
-   "date": "2026-12-15",
-   "file": "2026-12-15-0530.html"
+   "date": "2026-12-16",
+   "file": "2026-12-16-0530.html"
   },
   "history": {
-   "2026-12-09": {
-    "status": "PASS",
-    "content_status": "PASS"
-   },
    "2026-12-10": {
     "status": "PASS",
     "content_status": "PASS"
@@ -210,17 +206,21 @@
    "2026-12-15": {
     "status": "PASS",
     "content_status": "PASS"
+   },
+   "2026-12-16": {
+    "status": "PASS",
+    "content_status": "PASS"
    }
   }
  },
  "summary": {
   "CHECK": {
-   "total": 24,
-   "graded": 20,
+   "total": 28,
+   "graded": 22,
    "hit": 5,
-   "miss": 15,
+   "miss": 17,
    "pending": 4,
-   "not_evaluable": 0,
+   "not_evaluable": 2,
    "skipped": 0
   },
   "DIRECTIONAL": {
@@ -233,7 +233,7 @@
    "skipped": 0
   }
  },
- "graded_total": 24,
+ "graded_total": 26,
  "rows": {
   "CHECK": [
    {
@@ -605,13 +605,13 @@
     "level": "5100",
     "horizon": 1,
     "quote": "코스피 5,100 · 삼성전자 175,500 · SK하이닉스 1,191,000 · 원달러 1,324.",
-    "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
-    "actual": null,
-    "gross": null,
-    "exit_date": null,
-    "text": "KOSPI ≥ 5,100",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 5010.04,
+    "gross": 5010.04,
+    "exit_date": "2026-12-15",
+    "text": "KOSPI ≥ 5,100 · 실제 5,010.04 (기준 대비 -1.76%)",
     "needs_human_review": false
    },
    {
@@ -623,12 +623,12 @@
     "level": "175500",
     "horizon": 1,
     "quote": "코스피 5,100 · 삼성전자 175,500 · SK하이닉스 1,191,000 · 원달러 1,324.",
-    "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
+    "status": "NOT_EVALUABLE",
+    "verdict": "미평가·청산 세션 봉 없음",
+    "reason_code": "MISSING_BAR_EXIT",
     "actual": null,
     "gross": null,
-    "exit_date": null,
+    "exit_date": "2026-12-15",
     "text": "삼성전자 ≥ 175,500",
     "needs_human_review": false
    },
@@ -641,12 +641,12 @@
     "level": "1191000",
     "horizon": 1,
     "quote": "코스피 5,100 · 삼성전자 175,500 · SK하이닉스 1,191,000 · 원달러 1,324.",
-    "status": "PENDING",
-    "verdict": "대기·세션 미개장",
-    "reason_code": "WAITING_FOR_SESSION",
+    "status": "NOT_EVALUABLE",
+    "verdict": "미평가·청산 세션 봉 없음",
+    "reason_code": "MISSING_BAR_EXIT",
     "actual": null,
     "gross": null,
-    "exit_date": null,
+    "exit_date": "2026-12-15",
     "text": "SK하이닉스 ≥ 1,191,000",
     "needs_human_review": false
    },
@@ -659,14 +659,86 @@
     "level": "1324",
     "horizon": 1,
     "quote": "코스피 5,100 · 삼성전자 175,500 · SK하이닉스 1,191,000 · 원달러 1,324.",
+    "status": "GRADED",
+    "verdict": "빗나감",
+    "reason_code": null,
+    "actual": 1340.199951171875,
+    "gross": 1340.199951,
+    "exit_date": "2026-12-15",
+    "text": "USD/KRW ≤ 1,324 · 실제 1,340.20 (기준 대비 +1.22%)",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-0f62d93ce685c8b2",
+    "brief_date": "2026-12-16",
+    "kind": "CHECK",
+    "instrument": "KOSPI",
+    "direction": "AT_OR_ABOVE",
+    "level": "740.52",
+    "horizon": 1,
+    "quote": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
     "status": "PENDING",
     "verdict": "대기·세션 미개장",
     "reason_code": "WAITING_FOR_SESSION",
     "actual": null,
     "gross": null,
     "exit_date": null,
-    "text": "USD/KRW ≤ 1,324",
+    "text": "KOSPI ≥ 740.52",
+    "needs_human_review": true
+   },
+   {
+    "claim_id": "clm-fee83f12d02638ec",
+    "brief_date": "2026-12-16",
+    "kind": "CHECK",
+    "instrument": "삼성전자",
+    "direction": "AT_OR_ABOVE",
+    "level": "171700",
+    "horizon": 1,
+    "quote": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "삼성전자 ≥ 171,700",
     "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-cf01eb07affea6b0",
+    "brief_date": "2026-12-16",
+    "kind": "CHECK",
+    "instrument": "SK하이닉스",
+    "direction": "AT_OR_ABOVE",
+    "level": "1155000",
+    "horizon": 1,
+    "quote": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "SK하이닉스 ≥ 1,155,000",
+    "needs_human_review": false
+   },
+   {
+    "claim_id": "clm-6161afb45695a64c",
+    "brief_date": "2026-12-16",
+    "kind": "CHECK",
+    "instrument": "USD/KRW",
+    "direction": "AT_OR_BELOW",
+    "level": "1340",
+    "horizon": 1,
+    "quote": "코스피 5,010 · 코스닥 740.52 · 삼성전자 171,700 · SK하이닉스 1,155,000 · 원달러 1,340 · BTC 45,385달러.",
+    "status": "PENDING",
+    "verdict": "대기·세션 미개장",
+    "reason_code": "WAITING_FOR_SESSION",
+    "actual": null,
+    "gross": null,
+    "exit_date": null,
+    "text": "USD/KRW ≤ 1,340",
+    "needs_human_review": true
    }
   ],
   "DIRECTIONAL": [
@@ -786,7 +858,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-14T20:55:28+00:00",
+  "fetched_at": "2026-12-15T20:33:57+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
