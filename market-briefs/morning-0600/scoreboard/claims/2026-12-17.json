@@ -1,0 +1,198 @@
+[
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-17-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-17T05:30:00+09:00",
+  "as_of": "2026-12-17T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "범위 표기 [732.52, 5039.69] → 낮은 값 사용"
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "KS11",
+   "name": "KOSPI",
+   "yahoo_symbol": "^KS11"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "732.52",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,039.69 · 코스닥 732.52 · 삼성전자 174,000 · SK하이닉스 1,176,000 · 원달러 1,355 09 RTL · EDA Tech Radar 시높시스(12/10)",
+  "claim_id": "clm-a7e420354034b266",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-17-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-17T05:30:00+09:00",
+  "as_of": "2026-12-17T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "005930",
+   "name": "삼성전자",
+   "yahoo_symbol": "005930.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "174000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,039.69 · 코스닥 732.52 · 삼성전자 174,000 · SK하이닉스 1,176,000 · 원달러 1,355 09 RTL · EDA Tech Radar 시높시스(12/10)",
+  "claim_id": "clm-b05eb15514941393",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-17-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-17T05:30:00+09:00",
+  "as_of": "2026-12-17T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": false,
+   "note": null
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "KRX",
+   "symbol": "000660",
+   "name": "SK하이닉스",
+   "yahoo_symbol": "000660.KS"
+  },
+  "direction": "AT_OR_ABOVE",
+  "level": "1176000",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,039.69 · 코스닥 732.52 · 삼성전자 174,000 · SK하이닉스 1,176,000 · 원달러 1,355 09 RTL · EDA Tech Radar 시높시스(12/10)",
+  "claim_id": "clm-98287cc436b8abc3",
+  "as_of_basis": "DECISION_ASSUMED"
+ },
+ {
+  "schema_version": 1,
+  "source": {
+   "kind": "BRIEF",
+   "repo": "hero1356-kor/stock-broadcast-catchup",
+   "path": "market-briefs/morning-0600/2026-12-17-0530.html",
+   "commit_sha": "0000000000000000000000000000000000000000",
+   "channel": "morning-0600",
+   "permalink": null
+  },
+  "decision_at": "2026-12-17T05:30:00+09:00",
+  "as_of": "2026-12-17T05:30:00+09:00",
+  "benchmark": null,
+  "target": null,
+  "stop": null,
+  "cost_bps": 0,
+  "evidence": [],
+  "extractor": {
+   "method": "rule",
+   "version": "brief-extract-v1"
+  },
+  "review": {
+   "needs_human_review": true,
+   "note": "범위 표기 [9.0, 10.0, 12.0] → 낮은 값 사용"
+  },
+  "supersedes": null,
+  "claim_kind": "CHECK",
+  "instrument": {
+   "market": "MACRO",
+   "symbol": "KRW=X",
+   "name": "USD/KRW",
+   "yahoo_symbol": "KRW=X"
+  },
+  "direction": "AT_OR_BELOW",
+  "level": "9",
+  "measure": "SESSION_CLOSE_LEVEL",
+  "entry": {
+   "price_type": "SESSION_CLOSE",
+   "session_rule": "SAME_SESSION_IF_BEFORE_OPEN",
+   "price": null
+  },
+  "horizon": {
+   "unit": "SESSION",
+   "value": 1
+  },
+  "quote_text": "코스피 5,039.69 · 코스닥 732.52 · 삼성전자 174,000 · SK하이닉스 1,176,000 · 원달러 1,355 09 RTL · EDA Tech Radar 시높시스(12/10)",
+  "claim_id": "clm-d39ccd2f197953fa",
+  "as_of_basis": "DECISION_ASSUMED"
+ }
+]
