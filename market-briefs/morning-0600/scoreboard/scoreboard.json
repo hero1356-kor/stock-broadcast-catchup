@@ -90,7 +90,7 @@
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 26,417B",
+     "message": "HTML 28,995B",
      "evidence": [],
      "optional": false
     },
@@ -806,10 +806,10 @@
     "status": "GRADED",
     "verdict": "빗나감",
     "reason_code": null,
-    "actual": 1340.2099609375,
-    "gross": 1340.209961,
+    "actual": 1339.5999755859375,
+    "gross": 1339.599976,
     "exit_date": "2026-12-17",
-    "text": "USD/KRW ≤ 9 · 실제 1,340.21 (기준 대비 +14791.22%)",
+    "text": "USD/KRW ≤ 9 · 실제 1,339.60 (기준 대비 +14784.44%)",
     "needs_human_review": true
    }
   ],
@@ -930,7 +930,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-17T20:32:24+00:00",
+  "fetched_at": "2026-12-17T20:55:27+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
