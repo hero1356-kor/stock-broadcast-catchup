@@ -1,13 +1,8 @@
 {
  "schema": "brief-scoreboard.v1",
- "date_kst": "2026-12-19",
+ "date_kst": "2026-12-20",
  "channel": "morning-0600",
  "briefs": [
-  {
-   "date": "2026-12-06",
-   "file": "2026-12-06-0530.html",
-   "txt": true
-  },
   {
    "date": "2026-12-07",
    "file": "2026-12-07-0530.html",
@@ -72,32 +67,37 @@
    "date": "2026-12-19",
    "file": "2026-12-19-0530.html",
    "txt": true
+  },
+  {
+   "date": "2026-12-20",
+   "file": "2026-12-20-0530.html",
+   "txt": true
   }
  ],
  "gates": {
   "latest": {
-   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-19-0530.html",
+   "target": "/workspace/work/stock-broadcast-catchup/market-briefs/morning-0600/2026-12-20-0530.html",
    "status": "PASS",
    "content_status": "PASS",
    "checks": [
     {
      "rule": "F03",
      "status": "PASS",
-     "message": "파일명 규칙 일치: 2026-12-19-0530",
+     "message": "파일명 규칙 일치: 2026-12-20-0530",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 26,371B",
+     "message": "HTML 22,498B",
      "evidence": [],
      "optional": false
     },
     {
      "rule": "F02",
      "status": "PASS",
-     "message": "TXT 456자",
+     "message": "TXT 515자",
      "evidence": [],
      "optional": false
     },
@@ -125,7 +125,7 @@
     {
      "rule": "S03",
      "status": "PASS",
-     "message": "DATA CUT 2026-12-19 05:30 (발행 대비 0분)",
+     "message": "DATA CUT 2026-12-20 05:30 (발행 대비 0분)",
      "evidence": [],
      "optional": false
     },
@@ -139,7 +139,7 @@
     {
      "rule": "L01",
      "status": "PASS",
-     "message": "외부 링크 17개 모두 https",
+     "message": "외부 링크 14개 모두 https",
      "evidence": [],
      "optional": false
     },
@@ -153,7 +153,7 @@
     {
      "rule": "T01",
      "status": "PASS",
-     "message": "TXT 날짜 '12월 19일' 일치",
+     "message": "TXT 날짜 '12월 20일' 일치",
      "evidence": [],
      "optional": false
     },
@@ -174,19 +174,15 @@
     {
      "rule": "F04",
      "status": "PASS",
-     "message": "status.json date_kst 2026-12-19·ready",
+     "message": "status.json date_kst 2026-12-20·ready",
      "evidence": [],
      "optional": false
     }
    ],
-   "date": "2026-12-19",
-   "file": "2026-12-19-0530.html"
+   "date": "2026-12-20",
+   "file": "2026-12-20-0530.html"
   },
   "history": {
-   "2026-12-13": {
-    "status": "PASS",
-    "content_status": "PASS"
-   },
    "2026-12-14": {
     "status": "PASS",
     "content_status": "PASS"
@@ -208,6 +204,10 @@
     "content_status": "PASS"
    },
    "2026-12-19": {
+    "status": "PASS",
+    "content_status": "PASS"
+   },
+   "2026-12-20": {
     "status": "PASS",
     "content_status": "PASS"
    }
@@ -930,7 +930,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-18T20:55:41+00:00",
+  "fetched_at": "2026-12-19T20:31:34+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
@@ -940,6 +940,6 @@
   "errors": {}
  },
  "notes": [
-  "가격으로 채점할 주장이 추출되지 않은 브리핑: 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-18, 2026-12-19 — 이 날짜들에는 '가격 기준' 행이 없고, 핵심 결론도 방향 단정이 아니라 조건·확인 지침이라 억지로 주장으로 바꾸지 않았습니다."
+  "가격으로 채점할 주장이 추출되지 않은 브리핑: 2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-18, 2026-12-19, 2026-12-20 — 이 날짜들에는 '가격 기준' 행이 없고, 핵심 결론도 방향 단정이 아니라 조건·확인 지침이라 억지로 주장으로 바꾸지 않았습니다."
  ]
 }
