@@ -90,7 +90,7 @@
     {
      "rule": "F01",
      "status": "PASS",
-     "message": "HTML 22,498B",
+     "message": "HTML 25,128B",
      "evidence": [],
      "optional": false
     },
@@ -930,7 +930,7 @@
    "naver-sise-json",
    "yahoo-chart-v8"
   ],
-  "fetched_at": "2026-12-19T20:31:34+00:00",
+  "fetched_at": "2026-12-19T20:55:20+00:00",
   "symbols": [
    "000660.KS",
    "005930.KS",
